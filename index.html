@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olymp Banská Bystrica | Športový Areál</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .bg-olymps-blue { background-color: #001f3f; } /* Tmavomodrá */
+        .text-olymps-gold { color: #D4AF37; } /* Zlatá */
+        .border-olymps-gold { border-color: #D4AF37; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900 font-sans">
+
+    <nav class="bg-olymps-blue p-4 sticky top-0 z-50 shadow-lg">
+        <div class="container mx-auto flex justify-between items-center">
+            <h1 class="text-white font-bold text-xl">OLYMP <span class="text-olymps-gold">BB</span></h1>
+            <div class="space-x-6 text-white text-sm uppercase font-semibold">
+                <a href="#o-projekte" class="hover:text-olymps-gold transition">O projekte</a>
+                <a href="#sportoviska" class="hover:text-olymps-gold transition">Športoviská</a>
+                <a href="#naklady" class="hover:text-olymps-gold transition">Náklady</a>
+                <a href="#kontakt" class="hover:text-olymps-gold transition">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative h-[70vh] flex items-center justify-center bg-olymps-blue text-center text-white">
+        <div class="absolute inset-0 opacity-30 bg-[url('https://images.unsplash.com/photo-1595435064214-07d08316c52a?auto=format&fit=crop&q=80&w=1600')] bg-cover bg-center"></div>
+        <div class="relative z-10 px-4">
+            <h2 class="text-4xl md:text-6xl font-extrabold mb-4">Olymp Banská Bystrica</h2>
+            <p class="text-xl md:text-2xl text-olymps-gold font-light max-w-2xl mx-auto">
+                Moderný športový areál na Štiavničkách. Transformujeme nevyužité plochy na centrum regionálneho významu.
+            </p>
+            <a href="#o-projekte" class="mt-8 inline-block bg-olymps-gold text-white px-8 py-3 rounded-full font-bold hover:bg-yellow-600 transition">Zistiť viac</a>
+        </div>
+    </section>
+
+    <section id="o-projekte" class="py-20 container mx-auto px-4">
+        <div class="max-w-3xl mx-auto text-center">
+            <h3 class="text-3xl font-bold mb-6 border-b-4 border-olymps-gold inline-block">O projekte</h3>
+            <p class="text-lg leading-relaxed text-gray-700 mt-6">
+                Projekt reaguje na deficit moderných športovísk v Banskej Bystrici. Naším cieľom je efektívne prepojenie súkromného podnikania s verejným záujmom. [cite: 60, 61]
+            </p>
+        </div>
+    </section>
+
+    <section id="sportoviska" class="py-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold mb-12">Ponuka športovísk</h3>
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h4 class="text-2xl font-bold text-olymps-blue mb-4">Vnútorná hala</h4>
+                    <p>Určená pre celoročnú prevádzku bedmintonových kurtov a stolnotenisových stolov. [cite: 212]</p>
+                </div>
+                <div class="p-8 border rounded-xl shadow-sm hover:shadow-md transition">
+                    <h4 class="text-2xl font-bold text-olymps-blue mb-4">Vonkajšia zóna</h4>
+                    <p>Profesionálne tenisové kurty a moderné ihriská pre dynamický padel. [cite: 213]</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="naklady" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-4xl">
+            <h3 class="text-3xl font-bold mb-10 text-center">Odhadované náklady na výstavbu</h3>
+            <div class="overflow-x-auto bg-white rounded-lg shadow-lg">
+                <table class="w-full text-left border-collapse">
+                    <thead>
+                        <tr class="bg-olymps-blue text-white">
+                            <th class="p-4">Položka</th>
+                            <th class="p-4">Suma</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y">
+                        <tr><td class="p-4">Projektová dokumentácia a inžiniering</td><td class="p-4 font-bold text-olymps-blue">15 000 €</td></tr>
+                        <tr><td class="p-4">Príprava terénu a inžinierske siete</td><td class="p-4 font-bold text-olymps-blue">40 000 €</td></tr>
+                        <tr><td class="p-4">Výstavba haly (konštrukcia, povrch)</td><td class="p-4 font-bold text-olymps-blue">350 000 €</td></tr>
+                        <tr><td class="p-4">Vonkajšie kurty (špeciálne povrchy)</td><td class="p-4 font-bold text-olymps-blue">120 000 €</td></tr>
+                        <tr><td class="p-4">Zázemie (šatne, recepcia)</td><td class="p-4 font-bold text-olymps-blue">80 000 €</td></tr>
+                        <tr><td class="p-4 font-bold">CELKOM NÁKLADY</td><td class="p-4 font-bold text-xl text-olymps-gold">715 000 €</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer id="kontakt" class="bg-olymps-blue text-white py-16">
+        <div class="container mx-auto px-4 grid md:grid-cols-2 gap-12">
+            <div>
+                <h4 class="text-2xl font-bold mb-4 text-olymps-gold">Harmonogram</h4>
+                <p>Začiatok výstavby: <strong>Máj 2026</strong> [cite: 255]</p>
+                <p>Plánované otvorenie: <strong>August 2028</strong> [cite: 256]</p>
+            </div>
+            <div>
+                <h4 class="text-2xl font-bold mb-4 text-olymps-gold">Kontakt</h4>
+                <p>Peter Slovák – SLOVÁK SPORTS [cite: 160]</p>
+                <p>Sídlo: Trieda SNP 50, 974 01 Banská Bystrica [cite: 164]</p>
+            </div>
+        </div>
+        <div class="text-center mt-12 pt-8 border-t border-gray-700 opacity-50 text-sm">
+            &copy; 2026 Olymp Banská Bystrica. Maturitná práca - Peter Slovák.
+        </div>
+    </footer>
+
+</body>
+</html>
